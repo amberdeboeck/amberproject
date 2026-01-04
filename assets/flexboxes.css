@@ -1,0 +1,46 @@
+.two-columns {
+    display: flex;
+    gap: 20px; /* spacing between columns */
+}
+
+.column {
+    flex: 1; /* each column takes equal space */
+}
+/* Zorg dat de wrapper een flex-container is */
+.cards-wrapper {
+    display: flex;
+    flex-wrap: wrap; /* Laat de kaarten naar een nieuwe regel gaan als het scherm te smal is */
+    gap: 20px; /* Ruimte tussen de kaarten */
+    justify-content: center; /* Centrer de kaarten horizontaal */
+    padding: 20px;
+}
+
+/* Stijl voor elke individuele kaart */
+.card {
+    background-color: #f8f8f8;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    width: 200px; /* Breedte van elke kaart */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Afbeeldingen verkleinen en responsive maken */
+.card-image {
+    width: 100%; /* Past zich aan aan de breedte van de kaart */
+    height: auto; /* Verhoudingen behouden */
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Optioneel: h3 en p wat stijlen */
+.card h3 {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 0.9em;
+    color: #555;
+}

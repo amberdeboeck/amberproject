@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lost in Translation</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/flexboxes.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #ffffff;
+      min-height: 100vh;
+      scroll-behavior: smooth;
+      position: relative;
+    }
+
+    /* ACHTERGROND VIDEO */
+    .bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    /* DONKERE OVERLAY VOOR LEESBAARHEID */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 6, 20, 0.65);
+      z-index: -1;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 16px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(10, 6, 20, 0.8);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+      margin-left: 24px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* HERO */
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero {
+      max-width: 900px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .globe {
+      width: 420px;
+      height: 420px;
+      margin: 0 auto 40px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #b57aff, #5a1fb8, #1a0836 70%);
+      box-shadow: 0 0 80px rgba(168, 108, 255, 0.6);
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .author {
+      opacity: 0.8;
+      font-size: 1.2rem;
+      text-align: center;
+    }
+
+    /* WEKEN PAGINA */
+    section#weken {
+      padding: 120px 40px 80px;
+      background: #0b0617;
+    }
+
+    .week-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 60px;
+    }
+
+    .week-nav a {
+      padding: 10px 16px;
+      border-radius: 20px;
+      background: #2a145a;
+      color: white;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .week-nav a:hover {
+      background: #5a1fb8;
+    }
+
+    .week {
+      max-width: 900px;
+      margin: 0 auto 80px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .week h2 {
+      font-size: 2rem;
+      margin-bottom: 16px;
+      color: #c9a7ff;
+    }
+
+    .week p {
+      line-height: 1.6;
+      opacity: 0.85;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      font-size: 0.9rem;
+      opacity: 0.6;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2.2rem; }
+      .globe { width: 280px; height: 280px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ACHTERGROND VIDEO -->
+  <video autoplay loop muted playsinline class="bg-video">
+    <source src="train.mp4" type="video/mp4" />
+    Je browser ondersteunt geen video.
+  </video>
+
+  <!-- NAVIGATIE -->
+  <nav>
+    <div>
+      <a href="#home">Home</a>
+    </div>
+    <div>
+      <a href="#weken">Weken</a>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <header id="home">
+    <div class="hero">
+      
+      <h1>LOST IN TRA(I)NSLATION</h1>
+      <div class="author">amber de boeck | groep 1 </div>
+    </div>
+  </header>
+
+  <!-- WEKEN -->
+  <section id="weken">
+    <div class="week-nav">
+      <a href="#week1">Week 1</a>
+      <a href="#week2">Week 2</a>
+      <a href="#week3">Week 3</a>
+      <a href="#week4">Week 4</a>
+      <a href="#week5">Week 5</a>
+      <a href="#week6">Week 6</a>
+      <a href="#week7">Week 7</a>
+      <a href="#week8">Week 8</a>
+      <a href="#week9">Week 9</a>
+      <a href="#week10">Week 10</a>
+      <a href="#week11">Week 11</a>
+    </div>
+
+    <!-- WEEK CONTENT -->
+    <div class="week" id="week1"><h2>Week 1</h2><p>In week 1 was ik nog niet ingeschreven voor deze studierichting.</p></div>
+    <div class="week" id="week2"><h2>Week 2</h2><p>Na mijn instap in het project ben ik onmiddellijk gestart met het uitwerken van mijn prototype in Figma. Aangezien ik pas recent was aangesloten, had ik wat moeite om de opdracht volledig te begrijpen.</p> <p> Ik vond figma zelf geen moeilijk programma om te gebruiken. Ik vond al snel mijn weg binnen de applicatie en ik kon vlot aan de slag. Ik maakte de basis elementen voor mijn prototype.
+        ik begon te werken aan mijn perron-scherm en de vertrek uren. ik koos voor het kleurenpalet roos en wit </p>
+        <p> ik maakte gebruikt van componenten om efficient te kunnen werken. </p>
+</p> 
+<div class="cards-wrapper">
+  <div class="card">
+    <img src="perronscherm.png" class="card-image" onclick="openImage(this.src)">
+  </div>
+
+  <div class="card">
+    <img src="vertrekuren.png" class="card-image" onclick="openImage(this.src)">
+  </div>
+</div> 
+
+<div id="overlay" onclick="closeImage()">
+  <img id="overlay-img">
+</div>
+
+<script>
+  function openImage(src) {
+    document.getElementById("overlay-img").src = src;
+    document.getElementById("overlay").style.display = "flex";
+  }
+
+  function closeImage() {
+    document.getElementById("overlay").style.display = "none";
+  }
+</script>
+
+
+</div>
+</div>
+
+
+    <div class="week" id="week3"><h2>Week 3</h2><p>Tijdens de derde lesweek richtte ik mijn aandacht op het uitwerken van het derde scherm. Eerder was het me nog niet gelukt om dit onderdeel af te werken, omdat ik de informatie niet volledig begreep.</p> <p>
+                         Dankzij de informatie tijdens de les kreeg ik meer helderheid over de opdracht. Met deze nieuwe inzichten kon ik gericht aan de slag en het derde scherm verder uitwerken en afronden. Ik starte aan het maken van mijn wagon-scherm. ik had moeite met het visualiseren van
+                         hoe ik dit scherm er wou laten uitzien.
+                    </p> 
+<div class="cards-wrapper">
+  <div class="card">
+    <img src="wagonscherm.png"
+         class="card-image"
+         onclick="openImage(this.src)">
+  </div>
+</div> <!-- 👈 cards-wrapper sluiten -->
+
+<div id="overlay" onclick="closeImage()">
+  <img id="overlay-img">
+</div>
+
+<script>
+  function openImage(src) {
+    document.getElementById("overlay-img").src = src;
+    document.getElementById("overlay").style.display = "flex";
+  }
+
+  function closeImage() {
+    document.getElementById("overlay").style.display = "none";
+  }
+</script>
+
+
+</div>
+</div>
+
+    <div class="week" id="week4"><h2>Week 4</h2><p>In de vierde lesweek ben ik begonnen met het verfijnen van de details in mijn prototype. Ik zorgde ervoor dat de tekst correct gecentreerd werd en dat het kleurenpalet visueel in balans was en mooi afgewerkt oogde.</p>  <p>
+                         Daarnaast bracht ik structuur aan in de weergave van mijn comptonenten, zodat alles overzichtelijk en logisch gepresenteerd werd. Tot slot controleerde ik of er nog witruimte beschikbaar was die ik kon benutten als extra werkruimte, om het geheel efficiënter en gebruiksvriendelijker te maken.
+                    </p></div>
+    <div class="week" id="week5"><h2>Week 5</h2><p> In het begin had ik moeite om Visual Studio Code goed te begrijpen. De interface en werkwijze waren nieuw voor mij, waardoor ik regelmatig fouten maakte en vaak opnieuw moest beginnen. Dat zorgde voor de nodige frustratie.</p> <p>
+                         Thuis heb ik mijn vader, die professioneel als programmeur werkt, om hulp gevraagd. Dankzij zijn hulpg kreeg ik meer inzicht in hoe het programma functioneert. Na deze ondersteuning kon ik aan de slag met het bouwen van mijn website.
+                    </p> 
+<div class="cards-wrapper">
+  <div class="card">
+    <img src="week5.png"
+         class="card-image"
+         onclick="openImage(this.src)">
+  </div>
+</div> 
+
+<div id="overlay" onclick="closeImage()">
+  <img id="overlay-img">
+</div>
+
+<script>
+  function openImage(src) {
+    document.getElementById("overlay-img").src = src;
+    document.getElementById("overlay").style.display = "flex";
+  }
+
+  function closeImage() {
+    document.getElementById("overlay").style.display = "none";
+  }
+</script>
+
+
+</div>
+</div>
+
+    <div class="week" id="week6"><h2>Week 6</h2><p>In deze week begon ik wat te experimenteren met mijn HTML. Vooral in mijn index. ik heb er een achtergrond video in gezet en mijn lettertypes aangepast. Mijn week-pagina's bleven nog heel basic omdat mijn focus meer lag op de html pagina</p>
+    <p> ik had zelf een leuke achtergrond video gemaakt op after effects om deze als achtergrond te gebruiken in mijn week-pagina's. ik wou iets subtiel dat niet teveel opviel zodat mijn pagina's er niet te 'druk' uitzagen </p>
+<div class="cards-wrapper">
+  <div class="card">
+    <img src="week6.png" class="card-image" onclick="openImage(this.src)">
+  </div>
+  <div class="card">
+    <img src="week7.png" class="card-image" onclick="openImage(this.src)">
+  </div>
+</div>
+
+<div id="overlay" onclick="closeImage()">
+  <img id="overlay-img">
+</div>
+
+<script>
+  function openImage(src) {
+    document.getElementById("overlay-img").src = src;
+    document.getElementById("overlay").style.display = "flex";
+  }
+
+  function closeImage() {
+    document.getElementById("overlay").style.display = "none";
+  }
+</script>
+
+</div>
+</div>
+
+
+    <div class="week" id="week7"><h2>Week 7</h2><p>Tijdens de 7de week heb ik mijn week-pagina's verder afgemaakt. ik heb de video toegepast op de achtergrond van deze week-pagina's en een beetje ge-experimenteerd met welke aanpassingen ik kan doen met mijn week-pagina's om deze interessanter te maken.</p>
+    <div class="cards-wrapper">
+  <div class="card">
+    <img src="week7.png"
+         class="card-image"
+         onclick="openImage(this.src)">
+  </div>
+</div> 
+
+<div id="overlay" onclick="closeImage()">
+  <img id="overlay-img">
+</div>
+
+<script>
+  function openImage(src) {
+    document.getElementById("overlay-img").src = src;
+    document.getElementById("overlay").style.display = "flex";
+  }
+
+  function closeImage() {
+    document.getElementById("overlay").style.display = "none";
+  }
+</script>
+
+</div>
+</div>
+    <div class="week" id="week8"><h2>Week 8</h2><p>Ik heb feedback gevraagd aan de leerkracht omtrecht mijn webpagina. Als feedback heb ik gekregen om mijn achtergronden aan te passen omdat ze niets te maken hebben met het onderwerp. Als suggestie heeft de lector mij een youtube pagina gegeven met trein video's, voor de achtergrond van de week-pagina's had hij voorgesteld om eens op te zoeken hoe je een video op de achtergrond blurt, tot je er met je muisknop over gaat..</p>
+    <p> Dit was het einde van de les. Thuis heb ik hierond meer info gevraagd aan mijn vader en heb ik online wat opzoek werk gedaan over hoe ik mijn pagina kan verbeteren en het er 'professioneler' kan laten uitzien</p></div>
+    <div class="week" id="week9"><h2>Week 9</h2><p>Ik was tijdens deze les afwezig wegens ziekte. ik heb aan mijn medestudenten gevraagd wat de bedoeling was en heb van thuis uit mijn figma schermen interactief gemaakt.</p> 
+        <p> mijn figma schermen waren nog niet volledig afgewerkt dus ik heb deze verfijnd. ik dacht na over welke telefoon schermen ik nog zou kunnen toevoegen en ik heb een 'map' toegevoegd en deze ook interactief gemaakt</p>
+
+<div class="cards-wrapper">
+  <div class="card">
+    <img src="map.png"
+         class="card-image"
+         onclick="openImage(this.src)">
+  </div>
+</div> 
+
+<div id="overlay" onclick="closeImage()">
+  <img id="overlay-img">
+</div>
+
+<script>
+  function openImage(src) {
+    document.getElementById("overlay-img").src = src;
+    document.getElementById("overlay").style.display = "flex";
+  }
+
+  function closeImage() {
+    document.getElementById("overlay").style.display = "none";
+  }
+</script>
+
+</div>
+</div>
+
+    <div class="week" id="week10"><h2>Week 10</h2><p>In week 10 heeft de lector ons voorbeelden laten zien van andere websites. Ik vond die van mij heel simpel en wou een beetje uit de mouw komen. Ik heb research gedaan en een carousel toegevoegd aan mijn index.</p> <p> 
+        in de carousel kaarten had ik elke week-pagina ingezet zodat dit een overzichtelijker gevoel gaf. ik koos voor een blauw neon-thema. ik heb mijn week-pagina's ook aangepast aan deze stijl en heb er 'notitie' blokjes bijgezet zodat ik hierin mijn afbeeldingen kon toevoegen.
+    </p>
+
+<div class="cards-wrapper">
+  <div class="card">
+    <img src="week10.png"
+         class="card-image"
+         onclick="openImage(this.src)">
+  </div>
+</div> 
+
+<div id="overlay" onclick="closeImage()">
+  <img id="overlay-img">
+</div>
+
+<script>
+  function openImage(src) {
+    document.getElementById("overlay-img").src = src;
+    document.getElementById("overlay").style.display = "flex";
+  }
+
+  function closeImage() {
+    document.getElementById("overlay").style.display = "none";
+  }
+</script>
+</div>
+</div>
+
+    <div class="week" id="week11"><h2>Week 11</h2><p>Tijdens week 11 ben ik de laatste aanpassingen gaan doen aan mijn website. Ik vond het carousel concept toch niet zo fijn en wou alles op 1 pagina zetten. Ik heb dit aangepast en een trein achtergrond toegevoegd. Ik heb al mijn foto's toegevoegd aan mijn code en heb ook opgezocht hoe ik deze kan vergroten eens je er op klikt </p> <p>
+      Ik heb ook de footer toegevoegd, mijn groep toegevoegd aan de titel. en de laatste puntjes op de I gezet. Ik heb een smooth scroll animatie toegevoegd en ook een 'hover' animatie bij de afbeeldingen om duidelijk te maken dat je hier op kunt klikken.
+    </p></div>
+  </section>
+
+  <footer>
+    © 2025 — amber de boeck
+    <a href="https://app.netlify.com/projects/ambertailwind/overview">
+    <button>vorige file</button>
+</a>
+  </footer>
+
+</body>
+</html>

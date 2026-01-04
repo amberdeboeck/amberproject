@@ -1,0 +1,140 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Cabin:ital,wght@0,400..700;1,400..700&family=Momo+Trust+Display&family=Outfit:wght@100..900&display=swap');
+
+body{
+    color: #161717;
+    height:auto;
+    min-height:100vh;
+    font-family: 'Roboto';
+}
+
+header{
+    font-family: 'Cabin', 'Sans serif' ;
+    font-optical-sizing: auto;
+  font-weight: 4px
+    "wdth" 100;
+
+
+pre{
+    overflow: hidden;
+    font-size: .75em;
+}
+
+a{
+    font-weight: bold;
+}
+a:hover {
+    background-color: #161717;
+    color: #ffffff;
+}
+
+/* Container styling */
+.container {
+    font-family: 'Roboto';
+    max-width: 85vw;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title {
+    font-family: 'Montserrat';
+    font-size: 1em;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-top: 2em;
+}
+
+
+h1 {
+    font-family: 'Montserrat';
+    text-transform: uppercase;
+}
+h2 {
+    font-family: 'Montserrat';
+}
+h3 {
+    font-family: 'Montserrat';
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.cards-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    width: 100%; /* belangrijk */
+}
+
+
+
+.card {
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+#overlay img {
+  max-width: 90%;
+  max-height: 90%;
+}
+.week {
+  scroll-margin-top: 120px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.card-image {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+}
+
+/* Overlay die verschijnt wanneer je klikt */
+#overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* De grote afbeelding in de overlay */
+#overlay-img {
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 10px;
+}
